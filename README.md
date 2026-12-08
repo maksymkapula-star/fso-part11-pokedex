@@ -3,7 +3,7 @@
 Part 11 exercises: a CI/CD pipeline for the Pokedex app.
 
 - Deployed app: <ADD YOUR RENDER URL HERE>
-- Own pipeline (exercises 11.21–11.22): <ADD LINK TO YOUR BLOG APP REPOSITORY>
+- Own pipeline (exercises 11.21–11.22): https://github.com/maksymkapula-star/fso-part13-blogs
 
 ## Scripts
 
