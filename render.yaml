@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: full-stack-open-pokedex
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm run start-prod
+    healthCheckPath: /health
+    autoDeploy: false

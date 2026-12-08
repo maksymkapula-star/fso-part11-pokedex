@@ -1,0 +1,18 @@
+name: Periodic health check
+
+on:
+  workflow_dispatch:
+  schedule:
+    # once a day: frequent pings burn the free Actions minutes
+    - cron: '0 6 * * *'
+
+jobs:
+  health_check:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check the deployed service URL
+        uses: jtalk/url-health-check-action@v4
+        with:
+          url: ${{ vars.DEPLOY_URL }}/health
+          max-attempts: 3
+          retry-delay: 5s
